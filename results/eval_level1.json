@@ -1,0 +1,100 @@
+{
+  "clip_brief_raw_A": 22.301666666666666,
+  "clip_brief_raw_B": 31.100000000000005,
+  "clip_brief_final_A": 19.666666666666668,
+  "clip_brief_final_B": 25.813333333333333,
+  "clip_theme_final_A": 22.013333333333332,
+  "clip_theme_final_B": 18.295,
+  "diversity_A_raw": 0.2135,
+  "diversity_B_raw": 0.0897,
+  "diversity_A_final": 0.2271,
+  "diversity_B_final": 0.0645,
+  "metrics_A": [
+    {
+      "content_dist": 0.5274,
+      "style_dist": 0.628,
+      "ssim": 0.4775,
+      "color_dist": 0.0876,
+      "edge": 0.10780593007802963
+    },
+    {
+      "content_dist": 0.6303,
+      "style_dist": 0.6525,
+      "ssim": 0.5865,
+      "color_dist": 0.0872,
+      "edge": 0.11218205839395523
+    },
+    {
+      "content_dist": 0.5579,
+      "style_dist": 0.6796,
+      "ssim": 0.7217,
+      "color_dist": 0.0601,
+      "edge": 0.1189020574092865
+    },
+    {
+      "content_dist": 0.7754,
+      "style_dist": 0.6583,
+      "ssim": 0.3522,
+      "color_dist": 0.0109,
+      "edge": 0.11660642921924591
+    },
+    {
+      "content_dist": 0.6837,
+      "style_dist": 0.6295,
+      "ssim": 0.4268,
+      "color_dist": 0.1345,
+      "edge": 0.09319356083869934
+    },
+    {
+      "content_dist": 0.6556,
+      "style_dist": 0.5809,
+      "ssim": 0.5544,
+      "color_dist": 0.0282,
+      "edge": 0.11341304332017899
+    }
+  ],
+  "metrics_B": [
+    {
+      "content_dist": 0.6734,
+      "style_dist": 0.6306,
+      "ssim": 0.5229,
+      "color_dist": 0.0583,
+      "edge": 0.1110672801733017
+    },
+    {
+      "content_dist": 0.6931,
+      "style_dist": 0.6517,
+      "ssim": 0.5277,
+      "color_dist": 0.0825,
+      "edge": 0.11557062715291977
+    },
+    {
+      "content_dist": 0.7896,
+      "style_dist": 0.7692,
+      "ssim": 0.5731,
+      "color_dist": 0.0632,
+      "edge": 0.1339668482542038
+    },
+    {
+      "content_dist": 0.8103,
+      "style_dist": 0.6515,
+      "ssim": 0.4245,
+      "color_dist": 0.0501,
+      "edge": 0.11744816601276398
+    },
+    {
+      "content_dist": 0.6956,
+      "style_dist": 0.619,
+      "ssim": 0.5155,
+      "color_dist": 0.0399,
+      "edge": 0.11427982896566391
+    },
+    {
+      "content_dist": 0.6898,
+      "style_dist": 0.6587,
+      "ssim": 0.5416,
+      "color_dist": 0.0868,
+      "edge": 0.11513582617044449
+    }
+  ]
+}

@@ -1,0 +1,148 @@
+{
+  "client": 2,
+  "brief": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people",
+  "themes": [
+    "bicycle lanes and trams",
+    "green rooftops and courtyards",
+    "a night city with lit windows",
+    "an old district with brick facades",
+    "a river embankment with bridges",
+    "a public park with fountains"
+  ],
+  "A": [
+    {
+      "theme": "bicycle lanes and trams",
+      "json": {
+        "subject": "bicycle lanes and trams",
+        "setting": "abstract layered skyline of geometric shapes",
+        "style": "minimal geometric",
+        "lighting": "clean studio light",
+        "palette": [
+          "teal",
+          "orange"
+        ],
+        "composition": "centered",
+        "avoid": [
+          "text",
+          "people"
+        ]
+      },
+      "prompt": "bicycle lanes and trams, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    },
+    {
+      "theme": "green rooftops and courtyards",
+      "json": {
+        "subject": "green rooftops and courtyards",
+        "setting": "abstract layered skyline of geometric shapes",
+        "style": "minimal geometric",
+        "lighting": "clean studio light",
+        "palette": [
+          "teal",
+          "orange"
+        ],
+        "composition": "centered",
+        "avoid": [
+          "text",
+          "people"
+        ]
+      },
+      "prompt": "green rooftops and courtyards, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    },
+    {
+      "theme": "a night city with lit windows",
+      "json": {
+        "subject": "a night city with lit windows",
+        "setting": "abstract layered skyline of geometric shapes",
+        "style": "minimal geometric",
+        "lighting": "clean studio light",
+        "palette": [
+          "teal",
+          "orange"
+        ],
+        "composition": "centered",
+        "avoid": [
+          "text",
+          "people"
+        ]
+      },
+      "prompt": "a night city with lit windows, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    },
+    {
+      "theme": "an old district with brick facades",
+      "json": {
+        "subject": "an old district with brick facades",
+        "setting": "abstract layered skyline of geometric shapes",
+        "style": "minimal geometric",
+        "lighting": "clean studio light",
+        "palette": [
+          "teal",
+          "orange"
+        ],
+        "composition": "centered",
+        "avoid": [
+          "text",
+          "people"
+        ]
+      },
+      "prompt": "an old district with brick facades, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    },
+    {
+      "theme": "a river embankment with bridges",
+      "json": {
+        "subject": "a river embankment with bridges",
+        "setting": "abstract layered skyline of geometric shapes",
+        "style": "minimal geometric",
+        "lighting": "clean studio light",
+        "palette": [
+          "teal",
+          "orange"
+        ],
+        "composition": "centered",
+        "avoid": [
+          "text",
+          "people"
+        ]
+      },
+      "prompt": "a river embankment with bridges, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    },
+    {
+      "theme": "a public park with fountains",
+      "json": {
+        "subject": "a public park with fountains",
+        "setting": "abstract layered skyline of geometric shapes",
+        "style": "minimal geometric",
+        "lighting": "clean studio light",
+        "palette": [
+          "teal",
+          "orange"
+        ],
+        "composition": "centered",
+        "avoid": [
+          "text",
+          "people"
+        ]
+      },
+      "prompt": "a public park with fountains, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    }
+  ],
+  "B": [
+    {
+      "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people"
+    },
+    {
+      "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people"
+    },
+    {
+      "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people"
+    },
+    {
+      "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people"
+    },
+    {
+      "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people"
+    },
+    {
+      "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people"
+    }
+  ]
+}

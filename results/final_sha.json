@@ -1,0 +1,98 @@
+{
+  "A1": {
+    "seconds_style": 10.9,
+    "sha": "6c534cc65d597bbb",
+    "content_dist": 0.4661,
+    "style_dist": 0.3479,
+    "ssim": 0.6344,
+    "color_dist": 0.0833
+  },
+  "A2": {
+    "seconds_style": 9.8,
+    "sha": "f5100657eb5f6010",
+    "content_dist": 0.5461,
+    "style_dist": 0.3495,
+    "ssim": 0.7291,
+    "color_dist": 0.0875
+  },
+  "A3": {
+    "seconds_style": 10.1,
+    "sha": "26aa0aa926aa47e7",
+    "content_dist": 0.5167,
+    "style_dist": 0.4155,
+    "ssim": 0.8159,
+    "color_dist": 0.0596
+  },
+  "A4": {
+    "seconds_style": 9.8,
+    "sha": "759f33acca1e9728",
+    "content_dist": 0.6853,
+    "style_dist": 0.3226,
+    "ssim": 0.4944,
+    "color_dist": 0.0102
+  },
+  "A5": {
+    "seconds_style": 9.8,
+    "sha": "8fab22f961324f1c",
+    "content_dist": 0.6017,
+    "style_dist": 0.4945,
+    "ssim": 0.5733,
+    "color_dist": 0.1312
+  },
+  "A6": {
+    "seconds_style": 9.6,
+    "sha": "9a2b77aca6965f55",
+    "content_dist": 0.5273,
+    "style_dist": 0.3031,
+    "ssim": 0.7187,
+    "color_dist": 0.0246
+  },
+  "B1": {
+    "seconds_style": 9.8,
+    "sha": "517502bebd13c12f",
+    "content_dist": 0.5945,
+    "style_dist": 0.3763,
+    "ssim": 0.658,
+    "color_dist": 0.0574
+  },
+  "B2": {
+    "seconds_style": 8.5,
+    "sha": "32acf7eda850da35",
+    "content_dist": 0.6083,
+    "style_dist": 0.3561,
+    "ssim": 0.6724,
+    "color_dist": 0.0808
+  },
+  "B3": {
+    "seconds_style": 6.7,
+    "sha": "9aa4e878490900b5",
+    "content_dist": 0.699,
+    "style_dist": 0.2977,
+    "ssim": 0.6984,
+    "color_dist": 0.0594
+  },
+  "B4": {
+    "seconds_style": 8.4,
+    "sha": "26fa7e6678c1f48a",
+    "content_dist": 0.704,
+    "style_dist": 0.3207,
+    "ssim": 0.5629,
+    "color_dist": 0.0475
+  },
+  "B5": {
+    "seconds_style": 9.7,
+    "sha": "6bf91dea9b4aceaa",
+    "content_dist": 0.625,
+    "style_dist": 0.302,
+    "ssim": 0.666,
+    "color_dist": 0.0441
+  },
+  "B6": {
+    "seconds_style": 9.7,
+    "sha": "6ae16b0e650d0a2a",
+    "content_dist": 0.6092,
+    "style_dist": 0.3522,
+    "ssim": 0.6906,
+    "color_dist": 0.0846
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "variant": 11,
+  "client": 2,
+  "client_brief": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people",
+  "themes": [
+    "bicycle lanes and trams",
+    "green rooftops and courtyards",
+    "a night city with lit windows",
+    "an old district with brick facades",
+    "a river embankment with bridges",
+    "a public park with fountains"
+  ],
+  "style": "style_kandinsky.jpg (Кандинский, «Композиция VII», 1913; Wikimedia Commons, общественное достояние)",
+  "research_question": "5: единство серии — один seed + разные запросы (A) против разных seed + один запрос (B)",
+  "series_A": {
+    "seed": 101,
+    "prompts": [
+      "bicycle lanes and trams, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people",
+      "green rooftops and courtyards, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people",
+      "a night city with lit windows, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people",
+      "an old district with brick facades, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people",
+      "a river embankment with bridges, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people",
+      "a public park with fountains, abstract layered skyline of geometric shapes, minimal geometric, clean studio light, teal and orange colors, centered composition, no text, no people"
+    ],
+    "description": "один seed, разные запросы"
+  },
+  "series_B": {
+    "seeds": [
+      101,
+      102,
+      103,
+      104,
+      105,
+      106
+    ],
+    "prompt": "square podcast cover about the city environment, abstract layered skyline of geometric shapes, teal and orange palette, minimal flat style, no text, no people",
+    "description": "разные seed, один запрос"
+  },
+  "model": {
+    "id": "stabilityai/sd-turbo",
+    "revision": "b261bac6fd2cf515557d5d0707481eafa0485ec2",
+    "size": 512,
+    "steps": 1,
+    "guidance": 0.0
+  },
+  "style_transfer": {
+    "lib": "lab14_lib.py (Gatys et al.)",
+    "size": 192,
+    "content_layer": "relu4_2",
+    "style_layers": [
+      "relu1_1",
+      "relu2_1",
+      "relu3_1",
+      "relu4_1",
+      "relu5_1"
+    ],
+    "ratio": 0.01,
+    "steps": 40,
+    "init": "content",
+    "color": "full"
+  },
+  "postprocess": {
+    "op": "unsharp",
+    "amount": 1.0,
+    "sigma": 1.0,
+    "when": "after style"
+  },
+  "env": {
+    "python": "3.12.10",
+    "torch": "2.4.1+cpu",
+    "torchvision": "0.19.1+cpu",
+    "threads": 4
+  },
+  "date": "2026-12-17T02:55:55.651979",
+  "repeat_sha256_B1": {
+    "original": "517502bebd13c12f",
+    "repeat": "517502bebd13c12f",
+    "match": true
+  },
+  "labeling": "Изображения созданы с применением ИИ (Stable Diffusion Turbo + перенос стиля VGG19).",
+  "decision": "Серия не выпускается по правилу протокола: по K1/K3 менее 5 из 6 приняты обоими оценщиками; kappa=0.43 (на границе)."
+}
